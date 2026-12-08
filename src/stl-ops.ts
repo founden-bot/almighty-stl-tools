@@ -833,3 +833,51 @@ export function buildLithophaneTriangles(luminance: Float32Array, opts: Lithopha
 
   return out;
 }
+
+export interface StlMergePart {
+  verts: Float32Array;
+  scale?: number;
+  offsetMm?: [number, number, number];
+  /** If true, shift this part before applying offsetMm so its XY center is 0 and minZ is 0. */
+  normalizeToBed?: boolean;
+}
+
+/**
+ * Combine multiple triangle meshes into a single binary-STL-ready Float32Array with per-part
+ * scaling, centering, and translation.
+ */
+export function mergeStlParts(parts: StlMergePart[], centerResultOnBed = false): {
+  verts: Float32Array;
+  bounds: StlBounds;
+  partCount: number;
+} {
+  let totalFloats = 0;
+  for (const p of parts) totalFloats += p.verts.length;
+  let out: Float32Array = new Float32Array(totalFloats);
+  let ptr = 0;
+
+  for (const p of parts) {
+    const scale = p.scale ?? 1;
+    const [ox, oy, oz] = p.offsetMm ?? [0, 0, 0];
+    let cx = 0;
+    let cy = 0;
+    let minZ = 0;
+    if (p.normalizeToBed && p.verts.length > 0) {
+      const b = measureTriangles(p.verts);
+      cx = (b.min[0] + b.max[0]) * 0.5;
+      cy = (b.min[1] + b.max[1]) * 0.5;
+      minZ = b.min[2];
+    }
+    const v = p.verts;
+    for (let i = 0; i < v.length; i += 3) {
+      out[ptr++] = (v[i] - cx) * scale + ox;
+      out[ptr++] = (v[i + 1] - cy) * scale + oy;
+      out[ptr++] = (v[i + 2] - minZ) * scale + oz;
+    }
+  }
+
+  if (centerResultOnBed && out.length > 0) {
+    out = scaleAndCenterTriangles(out, 1, 1, 1, true, true);
+  }
+  return { verts: out, bounds: measureTriangles(out), partCount: parts.length };
+}
