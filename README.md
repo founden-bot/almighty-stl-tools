@@ -52,3 +52,16 @@ MIT
 ### Combine & Text-to-STL Tools
 - `mergeStlParts(parts, centerResultOnBed)`: combine multiple binary or ASCII STL parts with per-part scaling, centering, and X/Y/Z offsets into one binary STL.
 - Live browser tools: **[Merge STL Files](https://almighty.you/stl-merger)** and **[3D Text to STL Generator](https://almighty.you/text-to-stl)**.
+
+## Free CC0 Calibration STL Models (Pure Parametric CAD)
+
+- [Wall Thickness & Cosplay Foam Clearance Gauge (1-10 mm)](https://www.printables.com/model/1947810-wall-thickness-cosplay-foam-clearance-gauge-1-10-m) on Printables (CC0)
+- [Cosplay Dowel & Peg Joint Clearance Test (6 mm Peg, +0.10 to +0.50 mm)](https://www.printables.com/model/1947836-cosplay-dowel-peg-joint-clearance-test-6-mm-peg-01) on Printables (CC0)
+
+## More Free Zero-Upload Browser 3D Printing Tools
+
+- [3D Print Scale Calculator & STL Rescaler](https://almighty.you/3d-print-scale-calculator) (28 mm, 32 mm, 75 mm, 1:6, 1:12, 1:35, HO, N, 1:1 cosplay)
+- [Resin 3D Print Cost & Hollow Savings Calculator](https://almighty.you/resin-print-cost-calculator) (exact mL & hollow wall volume from STL surface area)
+- [Cosplay Helmet & Armor STL Sizer](https://almighty.you/cosplay-stl-sizer)
+- [3D Print Filament Weight & Cost Calculator](https://almighty.you/3d-print-cost-calculator)
+- [All 100+ Free Browser 3D Tools](https://almighty.you/tools)
