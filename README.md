@@ -48,3 +48,7 @@ fs.writeFileSync("helmet-part-b.stl", writeBinaryStl(split.partB));
 ## License
 
 MIT
+
+### Combine & Text-to-STL Tools
+- `mergeStlParts(parts, centerResultOnBed)`: combine multiple binary or ASCII STL parts with per-part scaling, centering, and X/Y/Z offsets into one binary STL.
+- Live browser tools: **[Merge STL Files](https://almighty.you/stl-merger)** and **[3D Text to STL Generator](https://almighty.you/text-to-stl)**.
