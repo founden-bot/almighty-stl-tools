@@ -78,3 +78,6 @@ MIT
 - [Miniature & Wargaming Base STL Generator](https://almighty.you/miniature-base-stl-generator) - Round, oval, and square beveled bases with flush Z=0 magnet sockets.
 - Reference engineering guide: [Gridfinity 42 mm Dimensions, 6x2 mm Magnet Clearances & High-Speed Slicer Settings](https://almighty.you/blog/gridfinity-bin-and-baseplate-sizes-magnet-holes-and-slicer-settings-guide)
 - Generates T-junction-free, Euler-closed watertight binary STLs (`0` degenerate triangles, `0` unmatched half-edges) for `1x1` to `6x6` storage bins (`2U` to `12U`, X/Y dividers, curved screw finger scoops, `+4.4 mm` stacking lips, flush `Z = 0` `6x2 mm` magnet bores) and `1x1` to `7x7` ultralight or top-drop magnet drawer baseplates.
+- [3D Spacer, Standoff & Bushing STL Generator (M2-M12 + Batch Plates)](https://almighty.you/3d-spacer-stl-generator)
+- [Fusion 360 Alternative for Instant Browser STEP/STL & Parametric Parts](https://almighty.you/fusion-360-alternative)
+- [Tinkercad Alternative (Zero-Login Browser STL Generators)](https://almighty.you/tinkercad-alternative)
