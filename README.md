@@ -60,5 +60,8 @@ MIT
 
 ### Parametric Gridfinity Bin & Baseplate STL Generator (`src/gridfinity.ts`)
 - Live zero-upload browser tool: [Gridfinity Bin & Baseplate STL Generator](https://almighty.you/gridfinity-bin-generator)
+- [3D Keychain & 2-Color Name Tag STL Generator](https://almighty.you/3d-keychain-stl-generator) - Custom 5-shape tags, raised 2-color rims, and exact Bambu AMS / M600 layer-swap readout.
+- [Cookie Cutter & Clay Cutter STL Generator](https://almighty.you/cookie-cutter-stl-generator) - Stepped keen-edge walls and ergonomic handles exported as watertight STL.
+- [Miniature & Wargaming Base STL Generator](https://almighty.you/miniature-base-stl-generator) - Round, oval, and square beveled bases with flush Z=0 magnet sockets.
 - Reference engineering guide: [Gridfinity 42 mm Dimensions, 6x2 mm Magnet Clearances & High-Speed Slicer Settings](https://almighty.you/blog/gridfinity-bin-and-baseplate-sizes-magnet-holes-and-slicer-settings-guide)
 - Generates T-junction-free, Euler-closed watertight binary STLs (`0` degenerate triangles, `0` unmatched half-edges) for `1x1` to `6x6` storage bins (`2U` to `12U`, X/Y dividers, curved screw finger scoops, `+4.4 mm` stacking lips, flush `Z = 0` `6x2 mm` magnet bores) and `1x1` to `7x7` ultralight or top-drop magnet drawer baseplates.
