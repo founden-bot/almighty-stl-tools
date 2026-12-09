@@ -81,3 +81,14 @@ MIT
 - [3D Spacer, Standoff & Bushing STL Generator (M2-M12 + Batch Plates)](https://almighty.you/3d-spacer-stl-generator)
 - [Fusion 360 Alternative for Instant Browser STEP/STL & Parametric Parts](https://almighty.you/fusion-360-alternative)
 - [Tinkercad Alternative (Zero-Login Browser STL Generators)](https://almighty.you/tinkercad-alternative)
+
+### Ready-to-Slice CC0 Parametric Starter Packs (Live Browser Customizers + Printables / itch.io)
+All packs below are CC0 Public Domain watertight binary STLs oriented flat on `Z = 0` with zero supports required:
+- **14-STL 3D Printing Workshop Starter Kit (ZIP on itch.io):** [Download CC0 Workshop Starter Kit](https://almighty3d.itch.io/cc0-3d-printing-workshop-parametric-starter-kit-14-watertight-stls)
+- **ISO 53 Involute Spur Gears & NEMA 17 Pinion:** [Customize Live](https://almighty.you/3d-gear-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948413-iso-involute-spur-gear-nema-17-pinion-pack-module)
+- **SLA Resin Vented & 58mm Espresso Dosing Funnels:** [Customize Live](https://almighty.you/3d-funnel-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948428-sla-resin-bottle-vented-funnel-58mm-espresso-dosin)
+- **IKEA Skadis 35mm J-Hook & 80mm Mini Shelf Bracket:** [Customize Live](https://almighty.you/3d-pegboard-hook-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948454-ikea-skadis-35mm-utility-j-hook-80mm-mini-shelf-br)
+- **ESP32 M3 Heat-Set Brass Insert Enclosure + Flat Lid:** [Customize Live](https://almighty.you/3d-enclosure-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948470-esp32-electronics-enclosure-base-flat-m3-lid-pack)
+- **AA (16-Cell) & 18650 (12-Cell) Battery Holder Trays:** [Customize Live](https://almighty.you/3d-battery-holder-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948501-aa-16-cell-18650-12-cell-battery-holder-pack-water)
+- **USB-C Cable Clips & Desk-Edge Clamps:** [Customize Live](https://almighty.you/3d-cable-clip-stl-generator)
+- **Standing 2-Color Desk Name Plates & Door Plaques:** [Customize Live](https://almighty.you/3d-name-plate-stl-generator)
