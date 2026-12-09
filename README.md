@@ -16,6 +16,7 @@ Zero-dependency TypeScript/Node library powering [Almighty's free browser 3D pri
 
 ### Mesh Editing, CAD Extrusion & Resin Prep
 - [Hollow STL & Resin Drain Hole Generator (1.5-4.0 mm wall shell + trapped pocket auto-fill)](https://almighty.you/stl-hollowing)
+- [Miniature & Wargaming Base STL Generator (25-100 mm Round, Oval, Hex & Square + Flush Z=0 Magnet Bore)](https://almighty.you/miniature-base-stl-generator)
 - [Image to STL Converter (PNG/JPG logo, 4.5mm keychain, 3D bas-relief coin & cookie cutter)](https://almighty.you/image-to-stl)
 - [Cookie Cutter & Polymer Clay Cutter STL Generator (0.45mm keen lip + matching dough press)](https://almighty.you/cookie-cutter-stl-generator)
 - [DXF to STL 2D CAD Extruder (AutoCAD, Fusion, SolidWorks & LightBurn ASCII DXF)](https://almighty.you/dxf-to-stl)
@@ -45,6 +46,8 @@ Zero-dependency TypeScript/Node library powering [Almighty's free browser 3D pri
 
 ## Free CC0 Calibration STL Models (Pure Parametric CAD)
 
+- **32mm Flagstone Miniature Base With Flush Z=0 5x2mm Magnet Bore:** [Thangs](https://thangs.com/designer/almighty3d/3d-model/32mm%20Flagstone%20Base%20With%20Flush%205x2mm%20Magnet%20Bore-1675940)
+- **MSLA Resin Hollow Wall Thickness (1.5-3.0mm) & Drain Hole (3-6mm) Gauge:** [Thangs](https://thangs.com/designer/almighty3d/3d-model/Resin%20Hollow%20Wall%20Thickness%20%26%20Drain%20Hole%20Gauge-1675942)
 - **20mm Flow Rate & Extrusion Calibration Cube (0.80 mm 2-perimeter wall):** [Thangs](https://thangs.com/designer/almighty3d/3d-model/20mm%20Flow%20Rate%20%26%20Extrusion%20Calibration%20Cube-1675909)
 - **M3 / M4 / M5 Bolt Hole & Thin-Wall Tolerance Gauge:** [Thangs](https://thangs.com/designer/almighty3d/3d-model/M3%2FM4%2FM5%20Bolt%20Hole%20%26%20Thin-Wall%20Tolerance%20Gauge-1675911)
 - **Wall Thickness & Cosplay Foam Clearance Gauge (1-10 mm):** [Printables](https://www.printables.com/model/1947810-wall-thickness-cosplay-foam-clearance-gauge-1-10-m) | [Pinshape](https://pinshape.com/items/133341-wall-thickness-cosplay-foam-clearance-gauge-1-to-10-mm) | [Thangs](https://thangs.com/designer/almighty3d/3d-model/Wall%20Thickness%20%26%20Cosplay%20Foam%20Gauge%20%281-10%20mm%29-1675782)
