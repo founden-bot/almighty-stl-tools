@@ -14,6 +14,19 @@ Zero-dependency TypeScript/Node library powering [Almighty's free browser 3D pri
 
 ## Try online (zero upload, runs locally in your browser)
 
+### Parametric 3D-Printable STL Generators (Watertight Binary STL, Zero Sign-Up)
+- [Gridfinity Bin & Baseplate STL Generator (42 mm pitch, 6x2 mm magnet sockets, scoop & dividers)](https://almighty.you/gridfinity-bin-generator)
+- [3D Involute Spur Gear STL Generator (ISO 53 single gears & meshing pairs, FDM backlash, NEMA 17 D-shaft)](https://almighty.you/3d-gear-stl-generator)
+- [3D Funnel & Espresso Dosing Ring STL Generator (SLA resin vented funnel, 58mm/54mm portafilter, zero supports)](https://almighty.you/3d-funnel-stl-generator)
+- [3D Electronics Project Box & Enclosure STL Generator (M3 heat-set inserts, snap-fit lid, ESP32/Arduino/Pi presets)](https://almighty.you/3d-enclosure-stl-generator)
+- [IKEA Skadis & 1/4-inch Pegboard Hook STL Generator (J-hooks, L-hooks, tool rings, shelf brackets flat on Z=0)](https://almighty.you/3d-pegboard-hook-stl-generator)
+- [3D Battery Holder STL Generator (AA, AAA, 18650, 21700, CR2032, 9V parametric organizer trays)](https://almighty.you/3d-battery-holder-stl-generator)
+- [3D Cable Clip & Desk Edge Clamp STL Generator (USB-C, HDMI, power cords, 3M VHB adhesive mounts)](https://almighty.you/3d-cable-clip-stl-generator)
+- [3D Name Plate & Desk Sign STL Generator (2-color Bambu AMS / M600 pause filament swap ready)](https://almighty.you/3d-name-plate-stl-generator)
+- [3D Keychain & Luggage Tag STL Generator (2-color embossed text & keyring loop)](https://almighty.you/3d-keychain-stl-generator)
+- [Miniature & Wargaming Base STL Generator (25-100 mm Round, Oval, Hex & Square + Flush Z=0 Magnet Bore)](https://almighty.you/miniature-base-stl-generator)
+- [Cookie Cutter STL Generator (Sharp cutting edge + reinforced handle rim from any icon or text)](https://almighty.you/cookie-cutter-stl-generator)
+
 ### Mesh Editing, CAD Extrusion & Resin Prep
 - [Hollow STL & Resin Drain Hole Generator (1.5-4.0 mm wall shell + trapped pocket auto-fill)](https://almighty.you/stl-hollowing)
 - [Miniature & Wargaming Base STL Generator (25-100 mm Round, Oval, Hex & Square + Flush Z=0 Magnet Bore)](https://almighty.you/miniature-base-stl-generator)
