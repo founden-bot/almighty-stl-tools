@@ -90,5 +90,6 @@ All packs below are CC0 Public Domain watertight binary STLs oriented flat on `Z
 - **IKEA Skadis 35mm J-Hook & 80mm Mini Shelf Bracket:** [Customize Live](https://almighty.you/3d-pegboard-hook-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948454-ikea-skadis-35mm-utility-j-hook-80mm-mini-shelf-br)
 - **ESP32 M3 Heat-Set Brass Insert Enclosure + Flat Lid:** [Customize Live](https://almighty.you/3d-enclosure-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948470-esp32-electronics-enclosure-base-flat-m3-lid-pack)
 - **AA (16-Cell) & 18650 (12-Cell) Battery Holder Trays:** [Customize Live](https://almighty.you/3d-battery-holder-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948501-aa-16-cell-18650-12-cell-battery-holder-pack-water)
-- **USB-C Cable Clips & Desk-Edge Clamps:** [Customize Live](https://almighty.you/3d-cable-clip-stl-generator)
+- **USB-C Cable Clips & Desk-Edge Clamps:** [Customize Live](https://almighty.you/3d-cable-clip-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948531-usb-c-4-slot-cable-clip-25mm-desk-edge-clamp-pack)
+- **M3 & M4 Metric Spacer & Flanged Standoff 4-Packs:** [Customize Live](https://almighty.you/3d-spacer-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948562-m3-10mm-m4-hex-flanged-spacer-standoff-4-pack-plat)
 - **Standing 2-Color Desk Name Plates & Door Plaques:** [Customize Live](https://almighty.you/3d-name-plate-stl-generator)
