@@ -93,3 +93,7 @@ All packs below are CC0 Public Domain watertight binary STLs oriented flat on `Z
 - **USB-C Cable Clips & Desk-Edge Clamps:** [Customize Live](https://almighty.you/3d-cable-clip-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948531-usb-c-4-slot-cable-clip-25mm-desk-edge-clamp-pack)
 - **M3 & M4 Metric Spacer & Flanged Standoff 4-Packs:** [Customize Live](https://almighty.you/3d-spacer-stl-generator) | [Printables CC0 Pack](https://www.printables.com/model/1948562-m3-10mm-m4-hex-flanged-spacer-standoff-4-pack-plat)
 - **Standing 2-Color Desk Name Plates & Door Plaques:** [Customize Live](https://almighty.you/3d-name-plate-stl-generator)
+
+## CAD Conversion Guide & CC0 Workshop Mega-Pack Vol. 2
+- [Convert STEP (.stp) & IGES CAD to High-Res STL/3MF for Bambu, Prusa & OrcaSlicer](https://almighty.you/guides/convert-step-cad-to-stl-3mf-for-bambu-prusa-orca)
+- [Download CC0 3D Printing Maker Workshop Pack Vol. 2 (18 Watertight STLs on itch.io)](https://almighty3d.itch.io/cc0-3d-printing-maker-workshop-pack-vol-2-18-watertight-stls)
