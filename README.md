@@ -3,16 +3,24 @@
 Zero-dependency TypeScript/Node library powering [Almighty's free browser 3D printing tools](https://almighty.you/tools):
 
 - **Parse & write binary and ASCII STL** (`parseStlTriangles`, `writeBinaryStl`)
-- **Measure exact dimensions & signed volume** (`measureTriangles` in mm and cm³)
-- **Resize, fix inch/metre units & seat on Z = 0** (`scaleAndCenterTriangles`)
+- **Hollow solid STLs with exact 3D Euclidean wall thickness & resin drain holes** (`stl-hollowing.ts`)
+- **Extrude 2D AutoCAD / Fusion / LightBurn ASCII DXF with bulge arcs & bolt holes to STL** (`dxf-to-stl.ts`)
+- **Slice any 3D STL at an exact Z height into a 1:1 millimeter laser-cutter SVG** (`stl-to-svg.ts`)
+- **Generate 3D-printable ISO/IEC 18004 Wi-Fi & URL QR code sign STLs** (`qr-matrix.ts`)
+- **Measure exact dimensions & signed volume** (`measureTriangles` in mm and cm3)
 - **Plane-split oversized STLs into two flat-capped printable halves** (`splitTrianglesByPlane`)
-- **Merge multiple STLs with per-part scaling and offsets** (`mergeStlParts`)
-- **Repair broken meshes** (`repairStlTriangles`: vertex welding, degenerate/duplicate triangle removal, BFS normal-winding orientation, open-hole capping)
+- **Repair broken meshes** (`repairStlTriangles`: vertex welding, BFS normal orientation, open-hole capping)
 - **Generate flat or curved lithophane STLs from luminance grids** (`buildLithophaneTriangles`)
 
 ## Try online (zero upload, runs locally in your browser)
 
-### Mesh Editing & Generation
+### Mesh Editing, CAD Extrusion & Resin Prep
+- [Hollow STL & Resin Drain Hole Generator (1.5-4.0 mm wall shell + trapped pocket auto-fill)](https://almighty.you/stl-hollowing)
+- [Image to STL Converter (PNG/JPG logo, 4.5mm keychain, 3D bas-relief coin & cookie cutter)](https://almighty.you/image-to-stl)
+- [Cookie Cutter & Polymer Clay Cutter STL Generator (0.45mm keen lip + matching dough press)](https://almighty.you/cookie-cutter-stl-generator)
+- [DXF to STL 2D CAD Extruder (AutoCAD, Fusion, SolidWorks & LightBurn ASCII DXF)](https://almighty.you/dxf-to-stl)
+- [QR Code & Wi-Fi Sign to 3D Printable STL Generator (M600 swap & Bambu AMS dual STL)](https://almighty.you/qr-code-to-stl)
+- [STL to 1:1 Millimeter SVG Cross-Section Slicer (laser cutting & cosplay templates)](https://almighty.you/stl-to-svg)
 - [STL Splitter (cut oversized helmets & props for 220mm/256mm beds)](https://almighty.you/stl-splitter)
 - [Merge STL Files (combine multiple parts on one build plate)](https://almighty.you/stl-merger)
 - [Online STL Mesh Repair (fix holes & inverted normals)](https://almighty.you/stl-repair)
@@ -23,52 +31,25 @@ Zero-dependency TypeScript/Node library powering [Almighty's free browser 3D pri
 - [Online G-Code Viewer & Layer Inspector (Marlin, Klipper, Bambu, Prusa, OrcaSlicer)](https://almighty.you/gcode-viewer)
 
 ### 3D Printing Calculators & Calibration
+- [3D Print Speed & Volumetric Flow Calculator (mm3/s to mm/s capsule math + Z magic numbers)](https://almighty.you/3d-print-speed-calculator)
+- [3D Print Time & 0.4mm vs 0.6mm Nozzle Savings Calculator](https://almighty.you/3d-print-time-calculator)
 - [3D Print Cost Calculator (FDM filament & SLA resin)](https://almighty.you/3d-print-cost-calculator)
 - [Resin 3D Print Cost & Hollow Savings Calculator](https://almighty.you/resin-print-cost-calculator)
 - [3D Print Scale Calculator & STL Rescaler (28mm, 32mm, 75mm, 1:6, 1:12, 1:35, HO, N)](https://almighty.you/3d-print-scale-calculator)
-- [Filament Spool Remaining Calculator (tare weights for Bambu, Overture, Polymaker, eSUN, Prusament)](https://almighty.you/filament-spool-remaining-calculator)
+- [Filament Spool Remaining Calculator (tare weights for Bambu, Overture, Polymaker, SUNLU, eSUN, Prusament)](https://almighty.you/filament-spool-remaining-calculator)
 - [3D Printer Calibration Calculator (Marlin M92 E-steps, Klipper rotation_distance, flow rate & shrinkage)](https://almighty.you/3d-printer-calibration-calculator)
 - [STL Printability Checker](https://almighty.you/stl-printability-checker)
 - [STL Volume & Weight Calculator](https://almighty.you/stl-volume-calculator)
 - [Cosplay Helmet & Armor STL Sizer](https://almighty.you/cosplay-stl-sizer)
-- [All 125+ Free Browser 3D Tools (FBX, GLB, Blend, STEP, 3MF, VRM, Source MDL)](https://almighty.you/tools)
-
-## Workflow Guides
-
-- [3D Printing Filament Cost, Spool Tracking & Calibration Guide](https://almighty.you/blog/3d-printing-filament-cost-spool-tracking-and-calibration-guide)
-- [Resin 3D Printing Miniatures: Scale, Hollowing & Cost Guide](https://almighty.you/blog/resin-3d-printing-miniatures-scale-hollowing-and-cost-guide)
-- [STEP, 3MF & CAD to STL 3D Printing Workflow Guide](https://almighty.you/blog/step-3mf-and-cad-to-stl-3d-printing-workflow-and-scanner-guide)
-- [Best 3D Printers & Filament for Cosplay Helmets and Props](https://almighty.you/blog/best-3d-printers-and-filament-for-cosplay-helmets-and-props)
+- [All 135+ Free Browser 3D Tools (FBX, GLB, Blend, STEP, 3MF, VRM, PBR, HDRI Cubemap)](https://almighty.you/tools)
 
 ## Free CC0 Calibration STL Models (Pure Parametric CAD)
 
+- **20mm Flow Rate & Extrusion Calibration Cube (0.80 mm 2-perimeter wall):** [Thangs](https://thangs.com/designer/almighty3d/3d-model/20mm%20Flow%20Rate%20%26%20Extrusion%20Calibration%20Cube-1675909)
+- **M3 / M4 / M5 Bolt Hole & Thin-Wall Tolerance Gauge:** [Thangs](https://thangs.com/designer/almighty3d/3d-model/M3%2FM4%2FM5%20Bolt%20Hole%20%26%20Thin-Wall%20Tolerance%20Gauge-1675911)
 - **Wall Thickness & Cosplay Foam Clearance Gauge (1-10 mm):** [Printables](https://www.printables.com/model/1947810-wall-thickness-cosplay-foam-clearance-gauge-1-10-m) | [Pinshape](https://pinshape.com/items/133341-wall-thickness-cosplay-foam-clearance-gauge-1-to-10-mm) | [Thangs](https://thangs.com/designer/almighty3d/3d-model/Wall%20Thickness%20%26%20Cosplay%20Foam%20Gauge%20%281-10%20mm%29-1675782)
 - **Cosplay Dowel & Peg Joint Clearance Test (6 mm Peg, +0.10 to +0.50 mm):** [Printables](https://www.printables.com/model/1947836-cosplay-dowel-peg-joint-clearance-test-6-mm-peg-01) | [Pinshape](https://pinshape.com/items/133342-cosplay-dowel-peg-joint-clearance-test-6-mm-peg-010-to-050-mm) | [Thangs](https://thangs.com/designer/almighty3d/3d-model/Cosplay%206mm%20Dowel%20%26%20Peg%20Joint%20Clearance%20Test-1675789)
 - **Metric Screw & Heat-Set Brass Insert Clearance Gauge (M2-M5):** [Printables](https://www.printables.com/model/1947867-metric-screw-and-heat-set-brass-insert-clearance-g) | [Pinshape](https://pinshape.com/items/133340-metric-screw-heat-set-brass-insert-clearance-gauge-m2-to-m5) | [Thangs](https://thangs.com/designer/almighty3d/3d-model/Metric%20Screw%20%26%20Insert%20Clearance%20Gauge%20%28M2%20to%20M5%29-1675777)
-
-## Quick usage (Node 22+ with TypeScript)
-
-```ts
-import fs from "node:fs";
-import {
-  parseStlTriangles,
-  repairStlTriangles,
-  splitTrianglesByPlane,
-  writeBinaryStl,
-} from "./src/stl-ops.ts";
-
-const raw = fs.readFileSync("helmet.stl");
-const verts = parseStlTriangles(raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength));
-
-// 1. Repair open holes, seams and inverted normals
-const repaired = repairStlTriangles(verts, true);
-console.log("Watertight:", repaired.watertightAfter, "Volume cm3:", repaired.bounds.volumeCm3.toFixed(1));
-
-// 2. Split along X = 0 with closed flat cut-face caps
-const split = splitTrianglesByPlane(repaired.verts, "x", 0, true);
-fs.writeFileSync("helmet-part-a.stl", writeBinaryStl(split.partA));
-fs.writeFileSync("helmet-part-b.stl", writeBinaryStl(split.partB));
-```
 
 ## License
 
