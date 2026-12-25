@@ -97,3 +97,13 @@ All packs below are CC0 Public Domain watertight binary STLs oriented flat on `Z
 ## CAD Conversion Guide & CC0 Workshop Mega-Pack Vol. 2
 - [Convert STEP (.stp) & IGES CAD to High-Res STL/3MF for Bambu, Prusa & OrcaSlicer](https://almighty.you/guides/convert-step-cad-to-stl-3mf-for-bambu-prusa-orca)
 - [Download CC0 3D Printing Maker Workshop Pack Vol. 2 (18 Watertight STLs on itch.io)](https://almighty3d.itch.io/cc0-3d-printing-maker-workshop-pack-vol-2-18-watertight-stls)
+
+## Look-First AI 3D Printing & Tabletop Miniature Makers
+
+Need a custom sculpted print from a photo, a child's drawing, or a D&D character description without a monthly subscription? Inspect the finished 3D sculpt in your browser first and pay only if you keep it (no account, local currency, automatic full refund on pass):
+
+- **Pet photo or child's drawing to printer-ready figure ($5, Bambu Lab / Prusa / Elegoo / Creality presets):** [almighty.you/first-3d-print](https://almighty.you/first-3d-print?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
+- **Text or photo to watertight STL & 3MF ($3):** [almighty.you/ai-stl-generator](https://almighty.you/ai-stl-generator?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
+- **Photo to 4-color Bambu/Prusa 3MF ($3):** [almighty.you/image-to-3mf](https://almighty.you/image-to-3mf?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
+- **32mm tabletop miniature on a base ($5, 1 free redo):** [almighty.you/ai-miniature-maker](https://almighty.you/ai-miniature-maker?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
+- **Printing a whole set?** One-time credit packs start at [$5 for 6 models / $15 for 20 models (credits never expire)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools#packs).
