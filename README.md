@@ -107,3 +107,10 @@ Need a custom sculpted print from a photo, a child's drawing, or a D&D character
 - **Photo to 4-color Bambu/Prusa 3MF ($3):** [almighty.you/image-to-3mf](https://almighty.you/image-to-3mf?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
 - **32mm tabletop miniature on a base ($5, 1 free redo):** [almighty.you/ai-miniature-maker](https://almighty.you/ai-miniature-maker?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools)
 - **Printing a whole set?** One-time credit packs start at [$5 for 6 models / $15 for 20 models (credits never expire)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_stl_tools#packs).
+
+
+## Q1 2027 Commercial 3D Pipelines & Print-Ready Asset Packs
+
+- **Commercial 3D Asset Packs & Free Watertight CC0 STLs:** https://almighty.you/3d-asset-packs?utm_source=github&utm_medium=repo&utm_campaign=stl_tools
+- **ArchViz & CAD Local Converters (IFC / STEP / Rhino 3DM):** https://almighty.you/archviz-3d-models?utm_source=github&utm_medium=repo&utm_campaign=stl_tools
+- **Studio Pro Plans ($29-$249/mo rollover) & One-Time Credit Packs ($15-$399):** https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=stl_tools
