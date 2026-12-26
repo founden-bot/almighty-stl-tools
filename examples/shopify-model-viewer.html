@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Almighty WebAR & Shopify model-viewer Starter</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body style="margin:0;display:grid;place-items:center;min-height:100vh;background:#fff">
+  <model-viewer
+    src="../stylized-glb/buddha.glb"
+    ios-src="../usdz-stl/ceramic-vessel.usdz"
+    alt="Almighty 3D product sample"
+    ar ar-modes="webxr scene-viewer quick-look"
+    camera-controls auto-rotate shadow-intensity="1"
+    style="width:min(92vw,720px);height:520px;border-radius:16px;border:1px solid #e5e5e5"
+  ></model-viewer>
+</body>
+</html>
