@@ -7,3 +7,7 @@
 - [3MF / STL / OBJ / GLB 線上互轉](https://almighty.you/zh-tw/3mf-to-stl)
 - [插畫或照片轉 3D 列印 STL 原型檔](https://almighty.you/zh-tw/drawing-to-3d-print)
 - [Unlimited 通行證與點數包（NT$33 起・新台幣一次買斷）](https://almighty.you/zh-tw/unlimited)
+
+## 免費 CC0 3D 列印校準測試模型
+- [60mm 公仔底座 + 6 階壁厚測試規 (CC0 / Cults3D)](https://cults3d.com/en/3d-model/tool/60mm-figurine-display-base-wall-step-calibration-gauge-cc0)
+- [繁體中文方案與 Unlimited 通行證 (NT$33 起・買斷)](https://almighty.you/zh-tw/unlimited)
