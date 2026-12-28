@@ -8,3 +8,7 @@ Bambu Studio・OrcaSlicer・Chitubox・Lychee Slicer でのスライス前に使
 - [3MF / STL / OBJ / GLB 相互変換](https://almighty.you/ja/3mf-to-stl)
 - [イラスト・写真から3Dプリント用STL生成（日本円買い切り）](https://almighty.you/ja/drawing-to-3d-print)
 - [Unlimited パス・AI生成クレジットパック（¥160〜・自動更新なし）](https://almighty.you/ja/unlimited)
+
+## 無料 CC0 3Dプリント校準テストモデル
+- [60mm フィギュア台座 + 6段階肉厚テストゲージ (CC0 / Cults3D)](https://cults3d.com/en/3d-model/tool/60mm-figurine-display-base-wall-step-calibration-gauge-cc0)
+- [日本語 料金・Unlimited パス (¥160〜・買い切り)](https://almighty.you/ja/unlimited)
