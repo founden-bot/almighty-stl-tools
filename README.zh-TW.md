@@ -11,5 +11,5 @@
 
 ## 批次轉檔、3D 道具點數包與單張立繪轉 VRM
 - **Unlimited 通行證（VRM 減面、FBX/PMX/GLB 互轉、STL 修復不限次數）**: 每月 US$5 自動續訂（隨時可取消），或單次買斷（1 小時 NT$33 / 24 小時 NT$99 / 30 天 NT$290） -> https://almighty.you/zh-tw/unlimited
-- **Studio 3D 點數包（Unity / Blender 道具與 3D 列印模型，永久有效）**: 首購 NT$65（4 點） / 入門 NT$160（9 點） / 創作者 NT$490（30 點） -> https://almighty.you/zh-tw/unlimited
+- **Studio 3D 點數包（Unity / Blender 道具與 3D 列印模型，購買後 12 個月內有效）**: 首購 NT$65（4 點） / 入門 NT$160（9 點） / 創作者 NT$490（30 點） -> https://almighty.you/zh-tw/unlimited
 - **單張 2D 立繪轉 3D VRM 角色（免費 3D 預覽，單個 NT$160 / 4 個 NT$490 / 10 個 NT$980）**: https://almighty.you/zh-tw/image-to-vrm
