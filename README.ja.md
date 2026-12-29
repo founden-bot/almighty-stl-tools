@@ -12,3 +12,4 @@ Bambu Studio・OrcaSlicer・Chitubox・Lychee Slicer でのスライス前に使
 ## 無料 CC0 3Dプリント校準テストモデル
 - [60mm フィギュア台座 + 6段階肉厚テストゲージ (CC0 / Cults3D)](https://cults3d.com/en/3d-model/tool/60mm-figurine-display-base-wall-step-calibration-gauge-cc0)
 - [日本語 料金・Unlimited パス (¥160〜・買い切り)](https://almighty.you/ja/unlimited)
+- [3Dモデラボ (日本コミュニティギャラリー・CC0 STL配布)](https://modelabo.net/gallery/4665)
